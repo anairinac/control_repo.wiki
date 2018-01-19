@@ -14,7 +14,7 @@
 1. Install VirtualBox and Vagrant on your machine
 2. Create a working directory named as you prefer: [WORKING_DIR]
 3. Create a file inside named `Vagrantfile` and add the following code:
-`
+```
 CPUS="1"
 MEMORY="1024"
 
@@ -27,4 +27,4 @@ Vagrant.configure("2") do |config|
     v.memory = MEMORY
   end
 end
-`
+```
