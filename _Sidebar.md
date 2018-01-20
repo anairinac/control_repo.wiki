@@ -7,3 +7,7 @@
 [4. Classes](https://github.com/anairinac/control_repo/wiki/Classes-and-Modules#classes)
 
 [5. Modules](https://github.com/anairinac/control_repo/wiki/Classes-and-Modules#modules)
+
+[6. Profiles](https://github.com/anairinac/control_repo/wiki/Roles-and-Profiles#profiles)
+
+[7. Roles](https://github.com/anairinac/control_repo/wiki/Roles-and-Profiles#roles)
