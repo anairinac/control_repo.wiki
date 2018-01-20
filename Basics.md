@@ -6,15 +6,11 @@ There are [built-in resource types](https://puppet.com/docs/puppet/5.3/type.html
 
 Examples of how resource configuration looks:
 ```ruby
-file { '/home/irina/configfile1':
-  ensure => file,
-  content => 'hello world',
+file { '/home/irina/configfile1':    # specify the namevar or name of your resource
+  ensure => file,                    # validate your resource exists and is a file type on the machine
+  content => 'hello world',          # makes sure the content of your file resource is the one specified
 }
 ```
-You need to specify a namevar for your resource: '/home/irina/configfile1'
-ensure part states you validate your resource exists and is a file type
-and content makes sure the content of your file resource is the one specified.
-
 Other resource example:
 ```ruby
 service { 'crond':
