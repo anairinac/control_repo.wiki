@@ -1,3 +1,5 @@
+# Building a manifest
+
 Inside manifests (.pp files), you will specify the desired state of your resources in certain nodes:
 
 ```ruby
