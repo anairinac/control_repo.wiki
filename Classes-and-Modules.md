@@ -59,3 +59,10 @@ Modules are packages of Puppet code. You can access modules shared by others on 
 * Supported modules maintained by Puppet
 * Approved modules are reviewed by Puppet
 * Community modules are submitted by community but not yet approved
+
+You can include modules to your code by adding them in your Puppetfile. Module use will be detailed in its Forge page. Remember to include its dependencies as well.
+```ruby
+mod 'puppet/nginx'
+mod 'puppetlabs/stdlib'
+mod 'puppetlabs/concat'
+```
