@@ -13,4 +13,4 @@ node default {
 ```
 > Note: You can't declare a resource more than once in the same node. This is to avoid conflicts in the ultimate desired state of your resource.
 
-You can use regular expressions on the node names. E.g.: "node /^master/ {}", "node /^web/ {}", "node /physical$/".
+You can use regular expressions on the node names. E.g.: `node /^master/ {}`, `node /^web/ {}`, `node /physical$/`.
