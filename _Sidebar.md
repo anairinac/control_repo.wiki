@@ -1,13 +1,15 @@
-[1. Set Up Your Dev Env](https://github.com/anairinac/control_repo/wiki/Set-Up#set-up-a-dev-env)
+[1. Set Up Your Dev Box](https://github.com/anairinac/control_repo/wiki/Vagrant-Box-Set-Up#set-up-a-dev-env)
 
-[2. Resources](https://github.com/anairinac/control_repo/wiki/Basics#resources)
+[2. Set Up Puppet](#)
 
-[3. Manifests](https://github.com/anairinac/control_repo/wiki/Manifests)
+[3. Resources](https://github.com/anairinac/control_repo/wiki/Basics#resources)
 
-[4. Classes](https://github.com/anairinac/control_repo/wiki/Classes-and-Modules#classes)
+[4. Manifests](https://github.com/anairinac/control_repo/wiki/Manifests)
 
-[5. Modules](https://github.com/anairinac/control_repo/wiki/Classes-and-Modules#modules)
+[5. Classes](https://github.com/anairinac/control_repo/wiki/Classes-and-Modules#classes)
 
-[6. Profiles](https://github.com/anairinac/control_repo/wiki/Roles-and-Profiles#profiles)
+[6. Modules](https://github.com/anairinac/control_repo/wiki/Classes-and-Modules#modules)
 
-[7. Roles](https://github.com/anairinac/control_repo/wiki/Roles-and-Profiles#roles)
+[7. Profiles](https://github.com/anairinac/control_repo/wiki/Roles-and-Profiles#profiles)
+
+[8. Roles](https://github.com/anairinac/control_repo/wiki/Roles-and-Profiles#roles)
