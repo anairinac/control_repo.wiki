@@ -25,6 +25,8 @@ server = nina.puppet.master #ADD THE NAME OF YOUR VM HERE
     * Save and quit that file
     * Source the file to apply changes: `source .bash_profile`
 6. Install r10k gem for version control: `gem install r10k`
+7. Test run: `puppet agent -t`
+![puppetagent-t](https://img42.com/KCyVJ+)
 
 # Version Control
  
