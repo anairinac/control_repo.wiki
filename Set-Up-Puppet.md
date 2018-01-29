@@ -17,7 +17,7 @@
     * At the end of the file, add 2 lines:
 ```ruby
 [agent]
-server = [ADD THE NAME OF YOUR VM HERE]
+server = nina.puppet.master #ADD THE NAME OF YOUR VM HERE
 ```
 5. Add Puppet to PATH (in order to use Puppet's version of Ruby)
     * `vim .bash_profile`
