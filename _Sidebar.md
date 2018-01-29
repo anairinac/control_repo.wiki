@@ -1,6 +1,6 @@
 [1. Set Up Your Dev Box](https://github.com/anairinac/control_repo/wiki/Vagrant-Box-Set-Up#set-up-a-dev-env)
 
-[2. Set Up Puppet](#)
+[2. Set Up Puppet](https://github.com/anairinac/control_repo/wiki/Set-Up-Puppet#installation)
 
 [3. Resources](https://github.com/anairinac/control_repo/wiki/Basics#resources)
 
