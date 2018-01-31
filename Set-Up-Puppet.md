@@ -1,7 +1,7 @@
 # Installation
 
 1. Make yourself root with `sudo su -`
-2. Get the Puppet repo: `rpm -Uvh https://yum.puppetlabs.com/puppet5/puppet5-release-el-7.rpm`
+2. Get the Puppet repo: `rpm -Uvh https://yum.puppetlabs.com/puppet5/puppet5-release-el-7.noarch.rpm`
 3. And install Puppet: `yum install -y puppetserver`
 > You may want to install Git and Vim too, by adding them to that command like this: `yum install -y puppetserver git vim`
 
